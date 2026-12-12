@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The inequalities include the equality cases in the original criterion. The reflection interchanges the red and blue alternatives while preserving both totals.",
+      "clause": "source-claim",
+      "conclusion": "Either red or blue meets the one-tenth size threshold, with complementary slack at most one fifteenth and the two required same-side cycle size comparisons.",
+      "definitions": "The quantity called q is the sum of the first red and last blue classes. The other total combines the two center classes and green border.",
+      "dependencies": "Fact four point one relates center size to total slack and the missed green neighbors. Proposition four point two gives size and order comparisons.",
+      "hypotheses": "The minimum degree is strictly above one third. The two sufficient size comparisons are the integer multiples of the two rational bounds on page nine.",
+      "nonvacuity": "The reflection fixes the green class and both center sizes and preserves the sum q. Either ordering of the red and blue slack is covered.",
+      "quantifiers": "Every index-two blow-up with a full pentagonal border is quantified, including the variant with the second center deleted.",
+      "scope_and_credit": "The proposition captures the intervening implication in the proof of Lemma five point two. That lemma's main conclusion contains neither the stated thresholds nor their witnesses.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b9f01bb83aeb14996abb7fbe1e948b1c32c339fe6a7b69e3694a0d77f984afe4",
+  "repository": "lean4human/L4H-20261212-210252-2F6B-VegaIndexTwoBorderCompletionCriterion",
+  "reviewer_operation": "site-review-VQWNAamIairazqIX5VGju9Uy0cXVIJzfgK61aaRogQI",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Read the frozen edition at this location and matched each quantified condition and conclusion to the exact manuscript and Lean. The recomputed byte digests match, and the clause occurs in both the quotation and its manuscript. Either red or blue meets the one-tenth size threshold, with complementary slack at most one fifteenth and the two required same-side cycle size comparisons. The proposition captures the intervening implication in the proof of Lemma five point two. That lemma's main conclusion contains neither the stated thresholds nor their witnesses.",
+  "source_digest": "4215d6a14432fb56ef19b7c62446d27b4d0d5a4098757974baa37eb1c2183814",
+  "target_id": "proposition"
+}
