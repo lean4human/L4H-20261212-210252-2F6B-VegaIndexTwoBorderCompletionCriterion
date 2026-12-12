@@ -9,5 +9,35 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-210252-2F6B-VegaIndexTwoBorderCompletionCriterion",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Consider an index-two Vega blow-up that retains $r_0$ and has minimum degree greater than $n/3$. Write $c$ for the center total, $g$ for $|V_{g_0}|$ and $q$ for $|V_{r_0}|+|V_{b_1}|$. If $c+g+q\\ge n/5$ and $c+g-q\\le 2n/15$, one of the red and blue borders has size at least $n/10$, with complementary cycle slack at most $n/15$ and the size ordering required by Proposition $4.4$(i).",
+          "title": "A class-size criterion for completing a border at index two",
+          "value": "This gives the implication from the two observable scalar bounds to the ordered border-completion hypotheses."
+        },
+        "zh": {
+          "statement": "设二阶 Vega 吹胀图保留 $r_0$ 且最小度大于 $n/3$。令 $c$ 为中心类总大小，$g=|V_{g_0}|$ 且 $q=|V_{r_0}|+|V_{b_1}|$。若 $c+g+q\\ge n/5$ 且 $c+g-q\\le 2n/15$，则红蓝边界中至少有一个大小至少为 $n/10$，其互补环类总余量至多为 $n/15$，并满足命题 $4.4$ 第一部分所需的类大小排序。",
+          "title": "二阶 Vega 图的边界补全类大小判据",
+          "value": "使二阶 Vega 图的边界补全类大小判据成为可独立核验的 Lean 命题。"
+        }
+      },
+      "source": {
+        "authors": [
+          "César Bispo",
+          "Walner Mendonça",
+          "Guilherme Oliveira Mota"
+        ],
+        "locator": "Section 5.2, page 9, equation 5.1 and its sufficiency",
+        "path": "README.md",
+        "prior_credit": "César Bispo Walner Mendonça Guilherme Oliveira Mota give the stated result or question.",
+        "revision": "bfd7a31a2d070959b091e0f0c20ad4361a84e3bc",
+        "sha256": "4215d6a14432fb56ef19b7c62446d27b4d0d5a4098757974baa37eb1c2183814"
+      },
+      "state": "preparing",
+      "target_digest": "5293daf44b30ee7b78e63889bb442ee19eb4373e55a1eed636315cc6436f2c23"
+    }
+  }
 }
